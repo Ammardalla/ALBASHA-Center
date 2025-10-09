@@ -20,22 +20,22 @@ function typeLetter() {
   window.onload = typeLetter;
 const slides = [
   {
-    image: 'url("1.webp")',
+    image: 'url("a3.jpg")',
   },
   {
-    image: 'url("2.jpg")',
-  },
-  {
-    image: 'url("3.jpg")',
+    image: 'url("a1.jpg")',
   },
     {
-    image: 'url("4.avif")',
+    image: 'url("a2.jpg")',
   },
   {
-    image: 'url("5.jpg")',
+    image: 'url("a4.jpg")',
+  },
+  {
+    image: 'url("a5.jpg")',
   },
     {
-    image: 'url("6.jpg")',
+    image: 'url("a6.jpg")',
   }
 ];
 
